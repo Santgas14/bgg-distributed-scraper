@@ -1,0 +1,29 @@
+# ===== Segredos e configuração local =====
+.env
+.bggcreds
+bgg_state.json
+
+# ===== Dados coletados =====
+*.csv
+
+# ===== Artefatos de execução =====
+*.log
+logs/
+screenshots/
+scrape_progress.json
+run_scraper.sh
+bgg_rebuild_backups/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDEs / SO =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

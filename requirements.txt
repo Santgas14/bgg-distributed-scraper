@@ -1,0 +1,15 @@
+# ===== Worker (coleta) =====
+playwright>=1.44        # automação de navegador headless (Chromium)
+beautifulsoup4>=4.12    # parsing de HTML
+lxml>=5.0               # parser rápido usado pelo BeautifulSoup
+
+# ===== Orquestração / monitoramento =====
+paramiko>=3.4           # cliente SSH para falar com o host Proxmox
+rich>=13.7              # dashboard e tabelas no terminal
+
+# ===== Exportação de dados =====
+pandas>=2.0             # junção e tratamento dos CSVs
+openpyxl>=3.1           # escrita do arquivo .xlsx
+
+# Após instalar, baixe o navegador do Playwright:
+#   python -m playwright install chromium
